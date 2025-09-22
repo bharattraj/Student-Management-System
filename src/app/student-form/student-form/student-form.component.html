@@ -1,0 +1,74 @@
+<!-- student-form.component.html -->
+<div class="student-form-container">
+    <h2>Student Registration Form</h2>
+  
+    <form [formGroup]="studentForm" (ngSubmit)="onSubmit()">
+      <!-- Name -->
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input id="name" formControlName="name" type="text" />
+        <div class="error" *ngIf="studentForm.get('name')?.touched && studentForm.get('name')?.invalid">
+          Name is required.
+        </div>
+      </div>
+  
+      <!-- Department -->
+      <div class="form-group">
+        <label for="department">Department</label>
+        <input id="department" formControlName="department" type="text" />
+        <div class="error" *ngIf="studentForm.get('department')?.touched && studentForm.get('department')?.invalid">
+          Department is required.
+        </div>
+      </div>
+  
+      <!-- Course -->
+      <div class="form-group">
+        <label for="course">Course</label>
+        <input id="course" formControlName="course" type="text" />
+        <div class="error" *ngIf="studentForm.get('course')?.touched && studentForm.get('course')?.invalid">
+          Course is required.
+        </div>
+      </div>
+  
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" formControlName="email" type="email" />
+        <div class="error" *ngIf="studentForm.get('email')?.touched && studentForm.get('email')?.invalid">
+          Enter a valid email address.
+        </div>
+      </div>
+  
+      <!-- Phone -->
+      <div class="form-group">
+        <label for="phone">Phone</label>
+        <input id="phone" formControlName="phone" type="text" />
+        <div class="error" *ngIf="studentForm.get('phone')?.touched && studentForm.get('phone')?.invalid">
+          Enter a valid phone number.
+        </div>
+      </div>
+  
+      <!-- Location -->
+      <div class="form-group">
+        <label for="location">Location</label>
+        <input id="location" formControlName="location" type="text" />
+        <div class="error" *ngIf="studentForm.get('location')?.touched && studentForm.get('location')?.invalid">
+          Location is required.
+        </div>
+      </div>
+  
+      <!-- Submit Button -->
+      <button type="submit" [disabled]="studentForm.invalid">Submit</button>
+    </form>
+  
+    <!-- Success Message -->
+    <div class="success" *ngIf="successMessage">
+      {{ successMessage }}
+    </div>
+  
+    <!-- Error Message -->
+    <div class="error" *ngIf="errorMessage">
+      {{ errorMessage }}
+    </div>
+  </div>
+  

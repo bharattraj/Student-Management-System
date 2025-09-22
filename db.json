@@ -1,0 +1,40 @@
+{
+  "students": [
+    {
+      "id": "35f8",
+      "name": "Bharat Raj",
+      "department": "CSE",
+      "course": "B.Tech",
+      "email": "kumarsomu321@gmail.com",
+      "phone": "6205227060",
+      "location": "Mumbai"
+    },
+    {
+      "id": "f34f",
+      "name": "Praduman",
+      "department": "it",
+      "course": "B.Tech",
+      "email": "kumarsom3231@gmail.com",
+      "phone": "6205227099",
+      "location": "delhi"
+    },
+    {
+      "id": "0391",
+      "name": "Zahan",
+      "department": "CSE",
+      "course": "B.Tech",
+      "email": "kumarsoaaam321@gmail.com",
+      "phone": "6205227061",
+      "location": "Assam"
+    },
+    {
+      "id": "1c37",
+      "name": "kl rahul",
+      "department": "it",
+      "course": "B.Tech",
+      "email": "kumarsomaa321@gmail.com",
+      "phone": "6205227061",
+      "location": "Mumbaii"
+    }
+  ]
+}
